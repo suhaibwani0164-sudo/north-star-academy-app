@@ -1,0 +1,18 @@
+
+{
+  "expo": {
+    "name": "The North Star Academy",
+    "slug": "north-star-academy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.northstaracademy.app"
+    },
+    "android": {
+      "package": "in.northstaracademy.app",
+      "versionCode": 1
+    }
+  }
+}
